@@ -90,9 +90,6 @@ start futures-trading-analysis.pbix
 
 開啟後從「主選單」頁開始瀏覽。
 
-## 個人貢獻
-
-本專案由本人獨立完成，包含資料蒐集、Power Query 清理、資料模型與報表設計。
 
 ## 結果圖表
 
